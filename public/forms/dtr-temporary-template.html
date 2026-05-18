@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Time Record (DTR) - MMSU Internship</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 40px; 
+            line-height: 1.6; 
+        }
+        .header { 
+            text-align: center; 
+            margin-bottom: 30px; 
+        }
+        .header h1 { 
+            margin: 0; 
+            color: #013220; 
+            font-size: 24px; 
+        }
+        .header h2 { 
+            margin: 5px 0; 
+            color: #333; 
+            font-size: 18px; 
+        }
+        .header p { 
+            margin: 5px 0; 
+            font-size: 12px; 
+            color: #666; 
+        }
+        .form-section { 
+            margin: 20px 0; 
+            padding: 15px; 
+            border: 1px solid #ddd; 
+        }
+        .form-section h3 { 
+            margin-top: 0; 
+            color: #013220; 
+            border-bottom: 2px solid #013220; 
+            padding-bottom: 5px; 
+        }
+        .form-row { 
+            display: flex; 
+            margin: 10px 0; 
+        }
+        .form-field { 
+            flex: 1; 
+            margin: 0 10px; 
+        }
+        .form-field label { 
+            display: block; 
+            font-weight: bold; 
+            margin-bottom: 5px; 
+            font-size: 12px; 
+        }
+        .form-field input { 
+            width: 100%; 
+            padding: 5px; 
+            border: 1px solid #ccc; 
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 15px 0; 
+            font-size: 12px; 
+        }
+        th, td { 
+            border: 1px solid #333; 
+            padding: 8px; 
+            text-align: center; 
+        }
+        th { 
+            background-color: #013220; 
+            color: white; 
+        }
+        .total-row { 
+            font-weight: bold; 
+            background-color: #f5f5f5; 
+        }
+        .signature-section { 
+            margin-top: 30px; 
+        }
+        .signature-box { 
+            border-top: 1px solid #000; 
+            width: 250px; 
+            margin-top: 40px; 
+            padding-top: 5px; 
+            text-align: center; 
+        }
+        .footer { 
+            margin-top: 40px; 
+            font-size: 10px; 
+            text-align: center; 
+            color: #666; 
+        }
+        .notes { 
+            font-size: 10px; 
+            margin: 10px 0; 
+            padding: 10px; 
+            background: #f9f9f9; 
+            border-left: 3px solid #013220;
+        }
+        .computation-table td {
+            text-align: left;
+            padding: 5px 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>MARIANO MARCOS STATE UNIVERSITY</h1>
+        <h2>DAILY TIME RECORD (DTR) - TEMPLATE</h2>
+        <p>Student Internship Program - Temporary Manual Form</p>
+        <p><em>Use this template only when RFID system is unavailable. All entries must be verified by supervisor.</em></p>
+    </div>
+
+    <div class="form-section">
+        <h3>STUDENT INFORMATION</h3>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Student Name:</label>
+                <input type="text" placeholder="Complete name">
+            </div>
+            <div class="form-field">
+                <label>Student ID:</label>
+                <input type="text" placeholder="ID number">
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Course:</label>
+                <input type="text" placeholder="Course program">
+            </div>
+            <div class="form-field">
+                <label>Company/Organization:</label>
+                <input type="text" placeholder="Host company name">
+            </div>
+        </div>
+        <div class="form-row">
+            <div class="form-field">
+                <label>Month/Period:</label>
+                <input type="text" placeholder="e.g., January 2024">
+            </div>
+            <div class="form-field">
+                <label>Department/Section:</label>
+                <input type="text" placeholder="Department assigned">
+            </div>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h3>ATTENDANCE RECORD</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th rowspan="2">Date</th>
+                    <th colspan="2">Morning</th>
+                    <th colspan="2">Afternoon</th>
+                    <th rowspan="2">Total Hours</th>
+                    <th rowspan="2">Supervisor's Initial</th>
+                </tr>
+                <tr>
+                    <th>Time In</th>
+                    <th>Time Out</th>
+                    <th>Time In</th>
+                    <th>Time Out</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>3</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>4</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>5</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>8</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>9</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>10</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>11</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>12</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>15</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>16</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>17</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>18</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>19</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>22</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>23</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>24</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>25</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>26</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>29</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>30</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr><td>31</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                <tr class="total-row"><td colspan="5"><strong>TOTAL HOURS FOR THE PERIOD:</strong></td><td></td><td></td></tr>
+            </tbody>
+        </table>
+        <p class="notes">
+            <strong>Note:</strong> Weekends (Saturday & Sunday) are excluded. Please record time in 24-hour format (e.g., 08:00, 17:00). 
+            Each day should total 8 hours (4 hours AM + 4 hours PM) for a standard internship day.
+        </p>
+    </div>
+
+    <div class="form-section">
+        <h3>HOURS COMPUTATION</h3>
+        <table class="computation-table">
+            <tr>
+                <td><strong>Total Hours Required for Internship:</strong></td>
+                <td><input type="number" value="486" style="width: 80px;"> hours</td>
+            </tr>
+            <tr>
+                <td><strong>Hours Rendered (This Period):</strong></td>
+                <td><input type="number" style="width: 80px;"> hours</td>
+            </tr>
+            <tr>
+                <td><strong>Previous Hours Rendered:</strong></td>
+                <td><input type="number" style="width: 80px;"> hours</td>
+            </tr>
+            <tr>
+                <td><strong>Cumulative Hours Rendered:</strong></td>
+                <td><input type="number" style="width: 80px;"> hours</td>
+            </tr>
+            <tr>
+                <td><strong>Remaining Hours:</strong></td>
+                <td><input type="number" style="width: 80px;"> hours</td>
+            </tr>
+            <tr>
+                <td><strong>Percentage Complete:</strong></td>
+                <td><input type="text" style="width: 80px;"> %</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="form-section">
+        <h3>VERIFICATION & CERTIFICATION</h3>
+        <p>I certify that the above is a true record of my attendance during the stated period. I understand that this manual form is only to be used when the RFID system is unavailable, and all entries must be verified by my immediate supervisor.</p>
+        
+        <div class="signature-section">
+            <div style="display: flex; justify-content: space-between; margin-top: 30px;">
+                <div>
+                    <div class="signature-box">Student Signature</div>
+                    <p style="font-size: 11px; margin: 5px 0;">Date: _______________</p>
+                </div>
+                <div>
+                    <div class="signature-box">Company Supervisor</div>
+                    <p style="font-size: 11px; margin: 5px 0;">Date: _______________</p>
+                </div>
+                <div>
+                    <div class="signature-box">Department Head</div>
+                    <p style="font-size: 11px; margin: 5px 0;">Date: _______________</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-section">
+        <h3>FOR UNIVERSITY USE ONLY</h3>
+        <table style="width: 100%; font-size: 11px;">
+            <tr>
+                <td style="padding: 5px;">Received by:</td>
+                <td style="padding: 5px;">_________________</td>
+                <td style="padding: 5px;">Date:</td>
+                <td style="padding: 5px;">_________________</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;">Verified by:</td>
+                <td style="padding: 5px;">_________________</td>
+                <td style="padding: 5px;">Date:</td>
+                <td style="padding: 5px;">_________________</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;">Data Entry (RFID System):</td>
+                <td style="padding: 5px;">_________________</td>
+                <td style="padding: 5px;">Date:</td>
+                <td style="padding: 5px;">_________________</td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;" colspan="4">
+                    <strong>Status:</strong> 
+                    <input type="checkbox"> Approved | 
+                    <input type="checkbox"> Needs Correction | 
+                    <input type="checkbox"> Rejected
+                </td>
+            </tr>
+            <tr>
+                <td style="padding: 5px;" colspan="4">
+                    <strong>Remarks:</strong> ___________________________________________________________________
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="notes" style="margin-top: 20px;">
+        <strong>IMPORTANT INSTRUCTIONS:</strong><br>
+        1. This temporary template is ONLY for use when RFID system is unavailable.<br>
+        2. Primary attendance tracking is via RFID - students must tap their cards daily.<br>
+        3. All manual entries require supervisor verification and signature.<br>
+        4. Submit this form to the OJT Coordinator within 3 days of the covered period.<br>
+        5. Falsifying time records is a serious offense and may result in termination of internship.
+    </div>
+
+    <div class="footer">
+        <p>InternLink System - Mariano Marcos State University | Office of Industry and External Linkages</p>
+        <p style="font-size: 9px; margin-top: 5px;">This is a temporary manual form. Primary system: RFID-based attendance tracking.</p>
+    </div>
+</body>
+</html>

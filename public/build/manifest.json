@@ -1,0 +1,136 @@
+{
+  "_OptimizedSidebar-B42aUaws.js": {
+    "file": "assets/OptimizedSidebar-B42aUaws.js",
+    "name": "OptimizedSidebar",
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js"
+    ],
+    "css": [
+      "assets/OptimizedSidebar-Bh54qAVs.css"
+    ]
+  },
+  "_OptimizedSidebar-Bh54qAVs.css": {
+    "file": "assets/OptimizedSidebar-Bh54qAVs.css",
+    "src": "_OptimizedSidebar-Bh54qAVs.css"
+  },
+  "_PasskeyManagement-BDBJNs6K.css": {
+    "file": "assets/PasskeyManagement-BDBJNs6K.css",
+    "src": "_PasskeyManagement-BDBJNs6K.css"
+  },
+  "_PasskeyManagement-D3nZDO7w.js": {
+    "file": "assets/PasskeyManagement-D3nZDO7w.js",
+    "name": "PasskeyManagement",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js"
+    ],
+    "css": [
+      "assets/PasskeyManagement-BDBJNs6K.css"
+    ]
+  },
+  "__plugin-vue_export-helper-D_RHAoH4.js": {
+    "file": "assets/_plugin-vue_export-helper-D_RHAoH4.js",
+    "name": "_plugin-vue_export-helper"
+  },
+  "resources/css/admin.css": {
+    "file": "assets/admin-D3_Pum1c.css",
+    "src": "resources/css/admin.css",
+    "isEntry": true
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-BoPlpJSn.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/company-list.css": {
+    "file": "assets/company-list-COC8a8rS.css",
+    "src": "resources/css/company-list.css",
+    "isEntry": true
+  },
+  "resources/css/dashboard.css": {
+    "file": "assets/dashboard-CZ8wpE6I.css",
+    "src": "resources/css/dashboard.css",
+    "isEntry": true
+  },
+  "resources/css/home.css": {
+    "file": "assets/home-BvLpoMP4.css",
+    "src": "resources/css/home.css",
+    "isEntry": true
+  },
+  "resources/images/mmsu-logo.png": {
+    "file": "assets/mmsu-logo-B7YzRoOY.png",
+    "src": "resources/images/mmsu-logo.png"
+  },
+  "resources/js/SidebarApp.js": {
+    "file": "assets/SidebarApp-B5M2Fud9.js",
+    "name": "SidebarApp",
+    "src": "resources/js/SidebarApp.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js",
+      "_OptimizedSidebar-B42aUaws.js"
+    ]
+  },
+  "resources/js/admin-dashboard.js": {
+    "file": "assets/admin-dashboard-BUjJDalk.js",
+    "name": "admin-dashboard",
+    "src": "resources/js/admin-dashboard.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js",
+      "_PasskeyManagement-D3nZDO7w.js"
+    ],
+    "css": [
+      "assets/admin-dashboard-CtITIuLr.css"
+    ]
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BoiuPHWc.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js",
+      "_PasskeyManagement-D3nZDO7w.js",
+      "_OptimizedSidebar-B42aUaws.js"
+    ],
+    "dynamicImports": [
+      "_PasskeyManagement-D3nZDO7w.js",
+      "resources/js/components/StudentHTIApplication.vue",
+      "resources/js/components/PasskeyEnrollment.vue"
+    ],
+    "css": [
+      "assets/app-Ccy-ic5j.css"
+    ],
+    "assets": [
+      "assets/mmsu-logo-B7YzRoOY.png"
+    ]
+  },
+  "resources/js/components/PasskeyEnrollment.vue": {
+    "file": "assets/PasskeyEnrollment-DTPcoxnf.js",
+    "name": "PasskeyEnrollment",
+    "src": "resources/js/components/PasskeyEnrollment.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "__plugin-vue_export-helper-D_RHAoH4.js"
+    ],
+    "css": [
+      "assets/PasskeyEnrollment-CC3e-y40.css"
+    ]
+  },
+  "resources/js/components/StudentHTIApplication.vue": {
+    "file": "assets/StudentHTIApplication-DaIQMiHt.js",
+    "name": "StudentHTIApplication",
+    "src": "resources/js/components/StudentHTIApplication.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.js",
+      "__plugin-vue_export-helper-D_RHAoH4.js",
+      "_PasskeyManagement-D3nZDO7w.js",
+      "_OptimizedSidebar-B42aUaws.js"
+    ],
+    "css": [
+      "assets/StudentHTIApplication-Dmtp8xau.css"
+    ]
+  }
+}
